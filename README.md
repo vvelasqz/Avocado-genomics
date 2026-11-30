@@ -211,7 +211,7 @@ To ensure reproducibility, we recommend:
 
 # Citation
 
-If you use these pipelines in your research, please cite the original software packages employed in each workflow, including:
+If you use these pipelines in your research, please cite the original software packages employed in each workflow, and the published paper
 
 ---
 
