@@ -1,5 +1,5 @@
 # Avocado-genomics
-Code associated with Minciencias project Establishment of a genomic sequencing model and integration of omics data in Colombian accessions and the manuscript "Unveiling the Genomic Landscape of Divergence in Colombian Avocados through two de novo Reference Genomes for Andean Lineages"
+Code associated with Minciencias grant 923 from 2023 "Establishment of a genomic sequencing model and integration of omics data in Colombian accessions" and the manuscript "Unveiling the Genomic Landscape of Divergence in Colombian Avocados through two de novo Reference Genomes for Andean Lineages"
 
 # Comparative Genomics Analysis Pipelines
 
